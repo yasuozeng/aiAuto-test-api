@@ -1,0 +1,38 @@
+调研api自动化平台-写产品需求-写详设-编码计划-执行编码
+
+ 📖 快速启动
+
+  后端：
+  cd backend
+  python -m venv venv
+  source venv/bin/activate  # Windows: venv\Scripts\activate
+  pip install -r requirements.txt
+  uvicorn app.main:app --reload --port 8000
+
+  前端：
+  cd frontend
+  npm install
+  npm run dev
+
+  访问：
+  - 前端：http://localhost:5173
+  - 后端API文档：http://localhost:8000/api/docs
+
+  测试账号信息
+
+  管理员账号
+
+  - 用户名：admin
+  - 邮箱：admin@example.com
+  - 密码：123456
+  - 权限：超级管理员
+
+  普通用户账号
+
+  - 用户名：testuser
+  - 邮箱：test@example.com
+  - 密码：123456
+  - 权限：普通用户
+
+  # 查看所有 Python 进程
+  Get-Process -Name python*
